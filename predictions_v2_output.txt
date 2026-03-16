@@ -1,0 +1,372 @@
+Training model on historical tournament data (2008-2025)...
+  Training examples: 1156
+  Features: [em_diff, oe_diff, de_diff, tempo_diff, barthag_diff, exp_diff]
+  Cross-validation accuracy: 0.719 (+/- 0.003)
+
+  Learned feature weights:
+    AdjEM_diff     :   0.0526  → higher = favors team A
+    AdjOE_diff     :   0.0259  → higher = favors team A
+    AdjDE_diff     :   0.0266  → higher = favors team A
+    Tempo_diff     :   0.0175  → higher = favors team A
+    Barthag_diff   :   0.6035  → higher = favors team A
+    Exp_diff       :  -0.0006  → higher = favors team B
+
+  Injury/Roster Adjustments Applied:
+    Alabama: AdjEM -3.5 (was 26.7, now 23.2)
+
+=====================================================================================
+  2026 NCAA TOURNAMENT PREDICTIONS (v2 — Trained Model)
+  Features: AdjEM, AdjOE, AdjDE, Tempo, Barthag, Experience
+  Training: 2008-2025 tournament outcomes via Bart Torvik data
+  Adjustments: Injury overrides, seed-line historical calibration
+=====================================================================================
+
+=====================================================================================
+  FIRST FOUR
+=====================================================================================
+
+  South Region Play-In:
+  (16) Prairie View A&M       def. (16) Lehigh                 | Win Prob: 50.6%
+
+  Midwest Region Play-In:
+  (16) UMBC                   def. (16) Howard                 | Win Prob: 50.6%
+
+  West Region Play-In:
+  (11) NC State               def. (11) Texas                  | Win Prob: 55.2%
+
+  Midwest Region Play-In:
+  (11) SMU                    def. (11) Miami OH               | Win Prob: 68.7%
+
+=====================================================================================
+  EAST REGION
+=====================================================================================
+
+  Team Profiles:
+    ( 1) Duke                 AdjEM: 37.3                 O: 128.2  D: 90.8  Tempo: 13.7  Exp: #39 (Very Exp)
+    (16) Siena                AdjEM: -1.7                 O: 107.2  D: 108.9  Tempo: -7.8  Exp: #130 (Experienced)
+    ( 8) Ohio State           AdjEM: 23.6                 O: 125.2  D: 101.6  Tempo: 2.9  Exp: #226 (Young)
+    ( 9) TCU                  AdjEM: 15.2                 O: 114.9  D: 99.6  Tempo: 2.4  Exp: #13 (Very Exp)
+    ( 5) St. John's           AdjEM: 25.7                 O: 119.8  D: 94.1  Tempo: 7.3  Exp: #80 (Experienced)
+    (12) Northern Iowa        AdjEM: 11.2                 O: 109.7  D: 98.6  Tempo: -5.3  Exp: #338 (Very Young)
+    ( 4) Kansas               AdjEM: 23.5                 O: 117.8  D: 94.4  Tempo: 6.3  Exp: #65 (Experienced)
+    (13) Cal Baptist          AdjEM: 7.2                  O: 107.5  D: 100.3  Tempo: -2.3  Exp: #38 (Very Exp)
+    ( 6) Louisville           AdjEM: 25.9                 O: 124.0  D: 98.2  Tempo: 4.0  Exp: #244 (Young)
+    (11) South Florida        AdjEM: 15.4                 O: 116.8  D: 101.4  Tempo: -0.3  Exp: #142 (Experienced)
+    ( 3) Michigan State       AdjEM: 26.7                 O: 122.9  D: 96.2  Tempo: 7.4  Exp: #51 (Experienced)
+    (14) North Dakota State   AdjEM: 5.4                  O: 111.4  D: 106.0  Tempo: -3.4  Exp: #70 (Experienced)
+    ( 7) UCLA                 AdjEM: 22.8                 O: 124.5  D: 101.8  Tempo: 3.6  Exp: #127 (Experienced)
+    (10) UCF                  AdjEM: 14.3                 O: 120.0  D: 105.7  Tempo: 2.1  Exp: #7 (Very Exp)
+    ( 2) UConn                AdjEM: 28.1                 O: 123.1  D: 95.0  Tempo: 8.8  Exp: #43 (Very Exp)
+    (15) Furman               AdjEM: -2.1                 O: 106.9  D: 109.0  Tempo: -8.7  Exp: #157 (Young)
+
+  --- Round of 64 ---
+  ( 1) Duke                   def. (16) Siena                  | Win Prob: 91.8%
+  ( 8) Ohio State             def. ( 9) TCU                    | Win Prob: 66.6%
+  ( 5) St. John's             def. (12) Northern Iowa          | Win Prob: 74.1%
+  ( 4) Kansas                 def. (13) Cal Baptist            | Win Prob: 78.6%
+  ( 6) Louisville             def. (11) South Florida          | Win Prob: 69.7%
+  ( 3) Michigan State         def. (14) North Dakota State     | Win Prob: 83.5%
+  ( 7) UCLA                   def. (10) UCF                    | Win Prob: 66.1%
+  ( 2) UConn                  def. (15) Furman                 | Win Prob: 89.4%
+
+  --- Round of 32 ---
+  ( 1) Duke                   def. ( 8) Ohio State             | Win Prob: 73.0%
+  ( 5) St. John's             def. ( 4) Kansas                 | Win Prob: 53.6%
+  ( 3) Michigan State         def. ( 6) Louisville             | Win Prob: 51.5%
+  ( 7) UCLA                   def. ( 2) UConn                  | Win Prob: 52.0% 🔥 UPSET
+
+  --- Sweet 16 ---
+  ( 1) Duke                   def. ( 5) St. John's             | Win Prob: 70.1%
+  ( 3) Michigan State         def. ( 7) UCLA                   | Win Prob: 56.9%
+
+  --- Elite 8 ---
+  ( 1) Duke                   def. ( 3) Michigan State         | Win Prob: 68.9%
+
+  >>> EAST CHAMPION: (1) Duke
+
+=====================================================================================
+  SOUTH REGION
+=====================================================================================
+
+  Team Profiles:
+    ( 1) Florida              AdjEM: 33.8                 O: 126.1  D: 92.3  Tempo: 8.5  Exp: #254 (Very Young)
+    (16) Prairie View A&M     AdjEM: -9.9                 O: 101.4  D: 111.4  Tempo: -12.6  Exp: #212 (Young)
+    ( 8) Clemson              AdjEM: 19.6                 O: 116.6  D: 97.0  Tempo: 3.2  Exp: #96 (Experienced)
+    ( 9) Iowa                 AdjEM: 21.9                 O: 122.1  D: 100.2  Tempo: 2.0  Exp: #229 (Young)
+    ( 5) Vanderbilt           AdjEM: 28.1                 O: 127.5  D: 99.3  Tempo: 7.3  Exp: #117 (Experienced)
+    (12) McNeese              AdjEM: 11.0                 O: 113.2  D: 102.2  Tempo: 0.7  Exp: #15 (Very Exp)
+    ( 4) Nebraska             AdjEM: 23.7                 O: 117.2  D: 93.5  Tempo: 7.5  Exp: #11 (Very Exp)
+    (13) Troy                 AdjEM: 1.7                  O: 110.7  D: 109.0  Tempo: -6.1  Exp: #68 (Experienced)
+    ( 6) North Carolina       AdjEM: 21.4                 O: 121.4  D: 100.0  Tempo: 4.9  Exp: #24 (Very Exp)
+    (11) VCU                  AdjEM: 16.2                 O: 119.3  D: 103.1  Tempo: 1.7  Exp: #49 (Very Exp)
+    ( 3) Illinois             AdjEM: 33.7                 O: 131.9  D: 98.2  Tempo: 6.6  Exp: #299 (Very Young)
+    (14) Penn                 AdjEM: 1.2                  O: 106.6  D: 105.4  Tempo: -6.0  Exp: #54 (Experienced)
+    ( 7) Saint Mary's         AdjEM: 21.8                 O: 119.4  D: 97.6  Tempo: 4.0  Exp: #71 (Experienced)
+    (10) Texas A&M            AdjEM: 18.5                 O: 119.9  D: 101.4  Tempo: 1.6  Exp: #113 (Experienced)
+    ( 2) Houston              AdjEM: 33.0                 O: 125.4  D: 92.4  Tempo: 9.0  Exp: #167 (Young)
+    (15) Idaho                AdjEM: 2.6                  O: 108.8  D: 106.2  Tempo: -8.9  Exp: #221 (Young)
+
+  --- Round of 64 ---
+  ( 1) Florida                def. (16) Prairie View A&M       | Win Prob: 92.7%
+  ( 9) Iowa                   def. ( 8) Clemson                | Win Prob: 56.3%
+  ( 5) Vanderbilt             def. (12) McNeese                | Win Prob: 77.7%
+  ( 4) Nebraska               def. (13) Troy                   | Win Prob: 84.7%
+  (11) VCU                    def. ( 6) North Carolina         | Win Prob: 52.0% 🔥 UPSET
+  ( 3) Illinois               def. (14) Penn                   | Win Prob: 90.3%
+  ( 7) Saint Mary's           def. (10) Texas A&M              | Win Prob: 55.7%
+  ( 2) Houston                def. (15) Idaho                  | Win Prob: 89.3%
+
+  --- Round of 32 ---
+  ( 1) Florida                def. ( 9) Iowa                   | Win Prob: 71.4%
+  ( 5) Vanderbilt             def. ( 4) Nebraska               | Win Prob: 57.9%
+  ( 3) Illinois               def. (11) VCU                    | Win Prob: 80.7%
+  ( 2) Houston                def. ( 7) Saint Mary's           | Win Prob: 72.0%
+
+  --- Sweet 16 ---
+  ( 1) Florida                def. ( 5) Vanderbilt             | Win Prob: 61.3%
+  ( 2) Houston                def. ( 3) Illinois               | Win Prob: 56.0%
+
+  --- Elite 8 ---
+  ( 2) Houston                def. ( 1) Florida                | Win Prob: 55.0%
+
+  >>> SOUTH CHAMPION: (2) Houston
+
+=====================================================================================
+  WEST REGION
+=====================================================================================
+
+  Team Profiles:
+    ( 1) Arizona              AdjEM: 35.5                 O: 126.9  D: 91.4  Tempo: 13.7  Exp: #12 (Very Exp)
+    (16) LIU                  AdjEM: -6.1                 O: 103.6  D: 109.8  Tempo: -5.8  Exp: #3 (Very Exp)
+    ( 8) Villanova            AdjEM: 19.1                 O: 119.6  D: 100.5  Tempo: 3.9  Exp: #19 (Very Exp)
+    ( 9) Utah State           AdjEM: 20.9                 O: 123.0  D: 102.1  Tempo: 4.0  Exp: #60 (Experienced)
+    ( 5) Wisconsin            AdjEM: 25.5                 O: 127.2  D: 101.6  Tempo: 5.4  Exp: #109 (Experienced)
+    (12) High Point           AdjEM: 8.2                  O: 115.7  D: 107.5  Tempo: -1.4  Exp: #84 (Experienced)
+    ( 4) Arkansas             AdjEM: 26.3                 O: 127.9  D: 101.7  Tempo: 7.5  Exp: #29 (Very Exp)
+    (13) Hawaii               AdjEM: 5.0                  O: 106.9  D: 101.8  Tempo: -3.7  Exp: #73 (Experienced)
+    ( 6) BYU                  AdjEM: 20.4                 O: 124.7  D: 104.3  Tempo: 4.5  Exp: #20 (Very Exp)
+    (11) NC State             AdjEM: 19.4                 O: 124.1  D: 104.7  Tempo: 0.3  Exp: #240 (Young)
+    ( 3) Gonzaga              AdjEM: 26.3                 O: 120.3  D: 94.0  Tempo: 7.4  Exp: #22 (Very Exp)
+    (14) Kennesaw State       AdjEM: 1.3                  O: 110.8  D: 109.5  Tempo: -8.0  Exp: #135 (Experienced)
+    ( 7) Miami FL             AdjEM: 19.6                 O: 121.1  D: 101.5  Tempo: 3.9  Exp: #31 (Very Exp)
+    (10) Missouri             AdjEM: 16.9                 O: 119.9  D: 103.0  Tempo: 1.2  Exp: #87 (Experienced)
+    ( 2) Purdue               AdjEM: 33.0                 O: 133.3  D: 100.3  Tempo: 9.2  Exp: #160 (Young)
+    (15) Queens               AdjEM: -2.4                 O: 114.7  D: 117.1  Tempo: -7.0  Exp: #69 (Experienced)
+
+  --- Round of 64 ---
+  ( 1) Arizona                def. (16) LIU                    | Win Prob: 92.4%
+  ( 9) Utah State             def. ( 8) Villanova              | Win Prob: 54.9%
+  ( 5) Wisconsin              def. (12) High Point             | Win Prob: 77.8%
+  ( 4) Arkansas               def. (13) Hawaii                 | Win Prob: 83.3%
+  (11) NC State               def. ( 6) BYU                    | Win Prob: 50.2% 🔥 UPSET
+  ( 3) Gonzaga                def. (14) Kennesaw State         | Win Prob: 86.5%
+  ( 7) Miami FL               def. (10) Missouri               | Win Prob: 54.5%
+  ( 2) Purdue                 def. (15) Queens                 | Win Prob: 91.2%
+
+  --- Round of 32 ---
+  ( 1) Arizona                def. ( 9) Utah State             | Win Prob: 75.2%
+  ( 4) Arkansas               def. ( 5) Wisconsin              | Win Prob: 52.1%
+  ( 3) Gonzaga                def. (11) NC State               | Win Prob: 63.4%
+  ( 2) Purdue                 def. ( 7) Miami FL               | Win Prob: 75.3%
+
+  --- Sweet 16 ---
+  ( 1) Arizona                def. ( 4) Arkansas               | Win Prob: 67.0%
+  ( 2) Purdue                 def. ( 3) Gonzaga                | Win Prob: 64.7%
+
+  --- Elite 8 ---
+  ( 1) Arizona                def. ( 2) Purdue                 | Win Prob: 53.5%
+
+  >>> WEST CHAMPION: (1) Arizona
+
+=====================================================================================
+  MIDWEST REGION
+=====================================================================================
+
+  Team Profiles:
+    ( 1) Michigan             AdjEM: 36.6                 O: 127.6  D: 91.0  Tempo: 14.0  Exp: #41 (Very Exp)
+    (16) UMBC                 AdjEM: -1.7                 O: 107.6  D: 109.2  Tempo: -5.1  Exp: #173 (Young)
+    ( 8) Georgia              AdjEM: 19.6                 O: 124.3  D: 104.8  Tempo: 2.6  Exp: #72 (Experienced)
+    ( 9) Saint Louis          AdjEM: 17.3                 O: 119.5  D: 102.2  Tempo: 1.9  Exp: #67 (Experienced)
+    ( 5) Texas Tech           AdjEM: 27.5                 O: 126.3  D: 98.8  Tempo: 5.1  Exp: #189 (Young)
+    (12) Akron                AdjEM: 11.8                 O: 117.2  D: 105.4  Tempo: -0.2  Exp: #63 (Experienced)
+    ( 4) Alabama              AdjEM: 26.7 → 23.2 (injury adj) O: 129.5  D: 102.8  Tempo: 6.6  Exp: #76 (Experienced)
+    (13) Hofstra              AdjEM: 8.3                  O: 113.2  D: 104.9  Tempo: -4.7  Exp: #207 (Young)
+    ( 6) Tennessee            AdjEM: 26.0                 O: 121.5  D: 95.5  Tempo: 4.1  Exp: #269 (Very Young)
+    (11) SMU                  AdjEM: 18.0                 O: 123.0  D: 105.0  Tempo: -0.0  Exp: #209 (Young)
+    ( 3) Virginia             AdjEM: 26.4                 O: 122.3  D: 95.8  Tempo: 7.8  Exp: #33 (Very Exp)
+    (14) Wright State         AdjEM: 3.4                  O: 112.4  D: 109.0  Tempo: -6.6  Exp: #147 (Experienced)
+    ( 7) Kentucky             AdjEM: 19.9                 O: 119.9  D: 100.0  Tempo: 3.3  Exp: #81 (Experienced)
+    (10) Santa Clara          AdjEM: 21.3                 O: 125.0  D: 103.7  Tempo: 2.1  Exp: #156 (Young)
+    ( 2) Iowa State           AdjEM: 31.1                 O: 123.8  D: 92.6  Tempo: 7.4  Exp: #210 (Young)
+    (15) Tennessee State      AdjEM: -4.1                 O: 107.8  D: 111.9  Tempo: -5.7  Exp: #30 (Very Exp)
+
+  --- Round of 64 ---
+  ( 1) Michigan               def. (16) UMBC                   | Win Prob: 91.5%
+  ( 8) Georgia                def. ( 9) Saint Louis            | Win Prob: 53.5%
+  (12) Akron                  def. ( 5) Texas Tech             | Win Prob: 52.0% 🔥 UPSET
+  (13) Hofstra                def. ( 4) Alabama                | Win Prob: 51.0% 🔥 UPSET
+  ( 6) Tennessee              def. (11) SMU                    | Win Prob: 65.6%
+  ( 3) Virginia               def. (14) Wright State           | Win Prob: 85.0%
+  (10) Santa Clara            def. ( 7) Kentucky               | Win Prob: 53.8% 🔥 UPSET
+  ( 2) Iowa State             def. (15) Tennessee State        | Win Prob: 91.2%
+
+  --- Round of 32 ---
+  ( 1) Michigan               def. ( 8) Georgia                | Win Prob: 78.5%
+  (12) Akron                  def. (13) Hofstra                | Win Prob: 56.0%
+  ( 3) Virginia               def. ( 6) Tennessee              | Win Prob: 50.2%
+  ( 2) Iowa State             def. (10) Santa Clara            | Win Prob: 70.2%
+
+  --- Sweet 16 ---
+  ( 1) Michigan               def. (12) Akron                  | Win Prob: 85.8%
+  ( 2) Iowa State             def. ( 3) Virginia               | Win Prob: 61.3%
+
+  --- Elite 8 ---
+  ( 1) Michigan               def. ( 2) Iowa State             | Win Prob: 59.0%
+
+  >>> MIDWEST CHAMPION: (1) Michigan
+
+=====================================================================================
+  FINAL FOUR
+=====================================================================================
+
+  --- Semifinal 1: East vs South ---
+  ( 1) Duke                   def. ( 2) Houston                | Win Prob: 56.9%
+
+  --- Semifinal 2: West vs Midwest ---
+  ( 1) Michigan               def. ( 1) Arizona                | Win Prob: 53.3%
+
+=====================================================================================
+  NATIONAL CHAMPIONSHIP
+=====================================================================================
+
+  ( 1) Duke                   def. ( 1) Michigan               | Win Prob: 50.2%
+
+  🏆 PREDICTED 2026 NATIONAL CHAMPION: (1) Duke 🏆
+     Win Probability: 50.2%
+
+=====================================================================================
+  PREDICTED UPSETS SUMMARY
+=====================================================================================
+
+  🔥 Round of 32: (7) UCLA over (2) UConn
+     Win Prob: 52.0% | Seed Diff: 5
+     Why: Small efficiency gap (5.4 pts); Better offense (124.5 vs 123.1); Tempo mismatch (slower team controls pace)
+
+  🔥 Round of 64: (11) VCU over (6) North Carolina
+     Win Prob: 52.0% | Seed Diff: 5
+     Why: Small efficiency gap (5.2 pts); Tempo mismatch (slower team controls pace)
+
+  🔥 Round of 64: (11) NC State over (6) BYU
+     Win Prob: 50.2% | Seed Diff: 5
+     Why: Small efficiency gap (1.0 pts); Tempo mismatch (slower team controls pace)
+
+  🔥 Round of 64: (12) Akron over (5) Texas Tech
+     Win Prob: 52.0% | Seed Diff: 7
+     Why: More experienced (#63 vs #189); Tempo mismatch (slower team controls pace)
+
+  🔥 Round of 64: (13) Hofstra over (4) Alabama
+     Win Prob: 51.0% | Seed Diff: 9
+     Why: Tempo mismatch (slower team controls pace); Injury adjustment applied to Alabama (-3.5 AdjEM)
+
+  🔥 Round of 64: (10) Santa Clara over (7) Kentucky
+     Win Prob: 53.8% | Seed Diff: 3
+     Why: Small efficiency gap (1.3 pts); Better offense (125.0 vs 119.9)
+
+=====================================================================================
+  NEAR-UPSET WATCH (close games, favorite < 58%)
+=====================================================================================
+     Round of 32: (5) St. John's over (4) Kansas — 53.6%
+  ⚠️ Round of 32: (3) Michigan State over (6) Louisville — 51.5%
+     Sweet 16: (3) Michigan State over (7) UCLA — 56.9%
+     Round of 64: (9) Iowa over (8) Clemson — 56.3%
+     Round of 64: (7) Saint Mary's over (10) Texas A&M — 55.7%
+     Round of 32: (5) Vanderbilt over (4) Nebraska — 57.9%
+     Sweet 16: (2) Houston over (3) Illinois — 56.0%
+     Elite 8: (2) Houston over (1) Florida — 55.0%
+     Round of 64: (9) Utah State over (8) Villanova — 54.9%
+     Round of 64: (7) Miami FL over (10) Missouri — 54.5%
+  ⚠️ Round of 32: (4) Arkansas over (5) Wisconsin — 52.1%
+     Elite 8: (1) Arizona over (2) Purdue — 53.5%
+     Round of 64: (8) Georgia over (9) Saint Louis — 53.5%
+     Round of 32: (12) Akron over (13) Hofstra — 56.0%
+  ⚠️ Round of 32: (3) Virginia over (6) Tennessee — 50.2%
+     Final Four: (1) Duke over (2) Houston — 56.9%
+
+=====================================================================================
+  COMPLETE BRACKET PICKS
+=====================================================================================
+
+  Round of 64:
+       ( 1) Duke                   92%
+       ( 8) Ohio State             67%
+       ( 5) St. John's             74%
+       ( 4) Kansas                 79%
+       ( 6) Louisville             70%
+       ( 3) Michigan State         83%
+       ( 7) UCLA                   66%
+       ( 2) UConn                  89%
+       ( 1) Florida                93%
+       ( 9) Iowa                   56%
+       ( 5) Vanderbilt             78%
+       ( 4) Nebraska               85%
+    🔥 (11) VCU                    52%
+       ( 3) Illinois               90%
+       ( 7) Saint Mary's           56%
+       ( 2) Houston                89%
+       ( 1) Arizona                92%
+       ( 9) Utah State             55%
+       ( 5) Wisconsin              78%
+       ( 4) Arkansas               83%
+    🔥 (11) NC State               50%
+       ( 3) Gonzaga                87%
+       ( 7) Miami FL               55%
+       ( 2) Purdue                 91%
+       ( 1) Michigan               92%
+       ( 8) Georgia                54%
+    🔥 (12) Akron                  52%
+    🔥 (13) Hofstra                51%
+       ( 6) Tennessee              66%
+       ( 3) Virginia               85%
+    🔥 (10) Santa Clara            54%
+       ( 2) Iowa State             91%
+
+  Round of 32:
+       ( 1) Duke                   73%
+       ( 5) St. John's             54%
+       ( 3) Michigan State         52%
+    🔥 ( 7) UCLA                   52%
+       ( 1) Florida                71%
+       ( 5) Vanderbilt             58%
+       ( 3) Illinois               81%
+       ( 2) Houston                72%
+       ( 1) Arizona                75%
+       ( 4) Arkansas               52%
+       ( 3) Gonzaga                63%
+       ( 2) Purdue                 75%
+       ( 1) Michigan               79%
+       (12) Akron                  56%
+       ( 3) Virginia               50%
+       ( 2) Iowa State             70%
+
+  Sweet 16:
+       ( 1) Duke                   70%
+       ( 3) Michigan State         57%
+       ( 1) Florida                61%
+       ( 2) Houston                56%
+       ( 1) Arizona                67%
+       ( 2) Purdue                 65%
+       ( 1) Michigan               86%
+       ( 2) Iowa State             61%
+
+  Elite 8:
+       ( 1) Duke                   69%
+       ( 2) Houston                55%
+       ( 1) Arizona                54%
+       ( 1) Michigan               59%
+
+  Final Four:
+       ( 1) Duke                   57%
+       ( 1) Michigan               53%
+
+  Championship:
+       ( 1) Duke                   50%

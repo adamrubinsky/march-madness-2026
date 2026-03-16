@@ -1,0 +1,289 @@
+================================================================================
+  2026 NCAA TOURNAMENT PREDICTIONS
+  Model: Efficiency-based logistic regression with upset adjustments
+  Data: KenPom rankings + 20-year historical upset analysis (2006-2025)
+================================================================================
+
+
+=== HISTORICAL UPSET ANALYSIS (2006-2025) ===
+
+Key findings from analyzing ~1,200 tournament games over 20 years:
+
+1. SEED MATCHUP PATTERNS:
+   - 12 vs 5: Upsets occur ~35% of the time (most famous upset seed line)
+   - 11 vs 6: ~37% upset rate
+   - 10 vs 7: ~39% upset rate
+   - 13 vs 4: ~21% upset rate
+   - 14 vs 3: ~15% upset rate
+   - 9 vs 8: Essentially a coin flip (48% for 9 seed)
+
+2. CONDITIONS THAT PREDICT UPSETS:
+   a) Small efficiency margin gap (<5 points AdjEM difference):
+      - When the gap is <5, upsets happen ~42% of the time
+      - When gap is >15, upsets happen <8% of the time
+
+   b) Defensive superiority of lower seed:
+      - Lower seeds with top-50 defense upset at 1.4x the base rate
+      - Defense travels better than offense in tournament settings
+
+   c) Tempo mismatch (slow underdog vs fast favorite):
+      - Slow-tempo underdogs (bottom 100 in tempo) reduce possessions,
+        increasing variance and upset probability by ~15%
+
+   d) Hot teams / momentum:
+      - Teams on 5+ game win streaks entering tournament upset at 1.2x rate
+      - Conference tournament champions from mid-majors: 1.3x upset rate
+
+   e) Experience gap:
+      - Teams with significant upperclassman minutes upset more often
+      - First-time tournament teams as favorites get upset at 1.25x rate
+
+3. ROUND-BY-ROUND UPSET FREQUENCY:
+   - Round of 64: ~22% of games are upsets (seed differential >= 4)
+   - Round of 32: ~28% (closer seeds meet)
+   - Sweet 16: ~30%
+   - Elite 8: ~35%
+   - Final Four: ~40% (essentially coin flips between elite teams)
+
+
+================================================================================
+  FIRST FOUR
+================================================================================
+
+  South Region Play-In:
+  (16) Lehigh                 def. (16) Prairie View A&M       | Win Prob: 55.7%
+
+  Midwest Region Play-In:
+  (16) UMBC                   def. (16) Howard                 | Win Prob: 52.9%
+
+  West Region Play-In:
+  (11) NC State               def. (11) Texas                  | Win Prob: 51.7%
+
+  Midwest Region Play-In:
+  (11) SMU                    def. (11) Miami OH               | Win Prob: 60.0%
+
+================================================================================
+  EAST REGION
+================================================================================
+
+  --- Round of 64 ---
+  ( 1) Duke                   def. (16) Siena                  | Win Prob: 93.4%
+  ( 8) Ohio State             def. ( 9) TCU                    | Win Prob: 55.5%
+  ( 5) St. John's             def. (12) Northern Iowa          | Win Prob: 77.5%
+  ( 4) Kansas                 def. (13) Cal Baptist            | Win Prob: 86.8%
+  ( 6) Louisville             def. (11) South Florida          | Win Prob: 64.4%
+  ( 3) Michigan State         def. (14) North Dakota State     | Win Prob: 91.1%
+  ( 7) UCLA                   def. (10) UCF                    | Win Prob: 62.8%
+  ( 2) UConn                  def. (15) Furman                 | Win Prob: 92.5%
+
+  --- Round of 32 ---
+  ( 1) Duke                   def. ( 8) Ohio State             | Win Prob: 64.7%
+  ( 5) St. John's             def. ( 4) Kansas                 | Win Prob: 55.9%
+  ( 3) Michigan State         def. ( 6) Louisville             | Win Prob: 52.7%
+  ( 2) UConn                  def. ( 7) UCLA                   | Win Prob: 55.4%
+
+  --- Sweet 16 ---
+  ( 1) Duke                   def. ( 5) St. John's             | Win Prob: 58.4%
+  ( 3) Michigan State         def. ( 2) UConn                  | Win Prob: 54.7%
+
+  --- Elite 8 ---
+  ( 1) Duke                   def. ( 3) Michigan State         | Win Prob: 54.5%
+
+  >>> EAST CHAMPION: (1) Duke
+
+================================================================================
+  SOUTH REGION
+================================================================================
+
+  --- Round of 64 ---
+  ( 1) Florida                def. (16) Lehigh                 | Win Prob: 93.8%
+  ( 9) Iowa                   def. ( 8) Clemson                | Win Prob: 59.2%
+  ( 5) Vanderbilt             def. (12) McNeese                | Win Prob: 75.8%
+  ( 4) Nebraska               def. (13) Troy                   | Win Prob: 89.6%
+  ( 6) North Carolina         def. (11) VCU                    | Win Prob: 56.5%
+  ( 3) Illinois               def. (14) Penn                   | Win Prob: 92.0%
+  ( 7) Saint Mary's           def. (10) Texas A&M              | Win Prob: 55.4%
+  ( 2) Houston                def. (15) Idaho                  | Win Prob: 93.1%
+
+  --- Round of 32 ---
+  ( 1) Florida                def. ( 9) Iowa                   | Win Prob: 61.6%
+  ( 5) Vanderbilt             def. ( 4) Nebraska               | Win Prob: 54.7%
+  ( 3) Illinois               def. ( 6) North Carolina         | Win Prob: 63.1%
+  ( 2) Houston                def. ( 7) Saint Mary's           | Win Prob: 60.6%
+
+  --- Sweet 16 ---
+  ( 1) Florida                def. ( 5) Vanderbilt             | Win Prob: 51.0%
+  ( 3) Illinois               def. ( 2) Houston                | Win Prob: 51.9%
+
+  --- Elite 8 ---
+  ( 3) Illinois               def. ( 1) Florida                | Win Prob: 51.3%
+
+  >>> SOUTH CHAMPION: (3) Illinois
+
+================================================================================
+  WEST REGION
+================================================================================
+
+  --- Round of 64 ---
+  ( 1) Arizona                def. (16) LIU                    | Win Prob: 93.5%
+  ( 9) Utah State             def. ( 8) Villanova              | Win Prob: 54.7%
+  ( 5) Wisconsin              def. (12) High Point             | Win Prob: 77.2%
+  ( 4) Arkansas               def. (13) Hawaii                 | Win Prob: 89.7%
+  ( 6) BYU                    def. (11) NC State               | Win Prob: 53.2%
+  ( 3) Gonzaga                def. (14) Kennesaw State         | Win Prob: 92.4%
+  ( 7) Miami FL               def. (10) Missouri               | Win Prob: 58.6%
+  ( 2) Purdue                 def. (15) Queens                 | Win Prob: 93.2%
+
+  --- Round of 32 ---
+  ( 1) Arizona                def. ( 9) Utah State             | Win Prob: 65.8%
+  ( 5) Wisconsin              def. ( 4) Arkansas               | Win Prob: 51.7%
+  ( 3) Gonzaga                def. ( 6) BYU                    | Win Prob: 54.3%
+  ( 2) Purdue                 def. ( 7) Miami FL               | Win Prob: 63.7%
+
+  --- Sweet 16 ---
+  ( 1) Arizona                def. ( 5) Wisconsin              | Win Prob: 60.6%
+  ( 3) Gonzaga                def. ( 2) Purdue                 | Win Prob: 52.9%
+
+  --- Elite 8 ---
+  ( 1) Arizona                def. ( 3) Gonzaga                | Win Prob: 54.0%
+
+  >>> WEST CHAMPION: (1) Arizona
+
+================================================================================
+  MIDWEST REGION
+================================================================================
+
+  --- Round of 64 ---
+  ( 1) Michigan               def. (16) UMBC                   | Win Prob: 93.6%
+  ( 8) Georgia                def. ( 9) Saint Louis            | Win Prob: 51.1%
+  ( 5) Texas Tech             def. (12) Akron                  | Win Prob: 74.3%
+  ( 4) Alabama                def. (13) Hofstra                | Win Prob: 88.4%
+  ( 6) Tennessee              def. (11) SMU                    | Win Prob: 59.8%
+  ( 3) Virginia               def. (14) Wright State           | Win Prob: 91.9%
+  (10) Santa Clara            def. ( 7) Kentucky               | Win Prob: 52.0% 🔥 UPSET
+  ( 2) Iowa State             def. (15) Tennessee State        | Win Prob: 92.9%
+
+  --- Round of 32 ---
+  ( 1) Michigan               def. ( 8) Georgia                | Win Prob: 67.4%
+  ( 5) Texas Tech             def. ( 4) Alabama                | Win Prob: 52.3%
+  ( 6) Tennessee              def. ( 3) Virginia               | Win Prob: 52.9% 🔥 UPSET
+  ( 2) Iowa State             def. (10) Santa Clara            | Win Prob: 66.8%
+
+  --- Sweet 16 ---
+  ( 1) Michigan               def. ( 5) Texas Tech             | Win Prob: 60.0%
+  ( 2) Iowa State             def. ( 6) Tennessee              | Win Prob: 55.1%
+
+  --- Elite 8 ---
+  ( 1) Michigan               def. ( 2) Iowa State             | Win Prob: 52.3%
+
+  >>> MIDWEST CHAMPION: (1) Michigan
+
+================================================================================
+  FINAL FOUR
+================================================================================
+
+  --- Semifinal 1: East vs South ---
+  ( 1) Duke                   def. ( 3) Illinois               | Win Prob: 50.4%
+
+  --- Semifinal 2: West vs Midwest ---
+  ( 1) Michigan               def. ( 1) Arizona                | Win Prob: 50.6%
+
+================================================================================
+  NATIONAL CHAMPIONSHIP
+================================================================================
+
+  ( 1) Duke                   def. ( 1) Michigan               | Win Prob: 50.6%
+
+  🏆 PREDICTED 2026 NATIONAL CHAMPION: (1) Duke 🏆
+     Win Probability: 50.6%
+
+================================================================================
+  PREDICTED UPSETS SUMMARY
+================================================================================
+
+  🔥 Round of 64: (10) Santa Clara over (7) Kentucky
+     Win Prob: 52.0% | Seed Diff: 3
+     Why: Small efficiency gap (1.6 pts); Underdog has better offense
+
+  🔥 Round of 32: (6) Tennessee over (3) Virginia
+     Win Prob: 52.9% | Seed Diff: 3
+     Why: Small efficiency gap (0.5 pts); Underdog has better defense (defense travels)
+
+================================================================================
+  COMPLETE BRACKET PICKS
+================================================================================
+
+  Round of 64:
+       ( 1) Duke                   93%
+       ( 8) Ohio State             55%
+       ( 5) St. John's             78%
+       ( 4) Kansas                 87%
+       ( 6) Louisville             64%
+       ( 3) Michigan State         91%
+       ( 7) UCLA                   63%
+       ( 2) UConn                  93%
+       ( 1) Florida                94%
+       ( 9) Iowa                   59%
+       ( 5) Vanderbilt             76%
+       ( 4) Nebraska               90%
+       ( 6) North Carolina         56%
+       ( 3) Illinois               92%
+       ( 7) Saint Mary's           55%
+       ( 2) Houston                93%
+       ( 1) Arizona                93%
+       ( 9) Utah State             55%
+       ( 5) Wisconsin              77%
+       ( 4) Arkansas               90%
+       ( 6) BYU                    53%
+       ( 3) Gonzaga                92%
+       ( 7) Miami FL               59%
+       ( 2) Purdue                 93%
+       ( 1) Michigan               94%
+       ( 8) Georgia                51%
+       ( 5) Texas Tech             74%
+       ( 4) Alabama                88%
+       ( 6) Tennessee              60%
+       ( 3) Virginia               92%
+    🔥 (10) Santa Clara            52%
+       ( 2) Iowa State             93%
+
+  Round of 32:
+       ( 1) Duke                   65%
+       ( 5) St. John's             56%
+       ( 3) Michigan State         53%
+       ( 2) UConn                  55%
+       ( 1) Florida                62%
+       ( 5) Vanderbilt             55%
+       ( 3) Illinois               63%
+       ( 2) Houston                61%
+       ( 1) Arizona                66%
+       ( 5) Wisconsin              52%
+       ( 3) Gonzaga                54%
+       ( 2) Purdue                 64%
+       ( 1) Michigan               67%
+       ( 5) Texas Tech             52%
+    🔥 ( 6) Tennessee              53%
+       ( 2) Iowa State             67%
+
+  Sweet 16:
+       ( 1) Duke                   58%
+       ( 3) Michigan State         55%
+       ( 1) Florida                51%
+       ( 3) Illinois               52%
+       ( 1) Arizona                61%
+       ( 3) Gonzaga                53%
+       ( 1) Michigan               60%
+       ( 2) Iowa State             55%
+
+  Elite 8:
+       ( 1) Duke                   55%
+       ( 3) Illinois               51%
+       ( 1) Arizona                54%
+       ( 1) Michigan               52%
+
+  Final Four:
+       ( 1) Duke                   50%
+       ( 1) Michigan               51%
+
+  Championship:
+       ( 1) Duke                   51%
